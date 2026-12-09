@@ -9,7 +9,7 @@
 ![elastic](https://www.vectorlogo.zone/logos/elastic/elastic-ar21.svg)
 ![grafana](https://www.vectorlogo.zone/logos/grafana/grafana-ar21.svg)
 ![prometheusio](https://www.vectorlogo.zone/logos/prometheusio/prometheusio-ar21.svg)
-![Playwright](https://miro.medium.com/v2/resize:fit:1002/1*O13sh8oblFMCj2kV8_XDhQ.png)
+![Playwright](https://assets.streamlinehq.com/image/private/w_300,h_300,ar_1/f_auto/v1/icons/2/playwright-y50bnthygb3rvsppvkm9e.png/playwright-q55xzpenhgjsodksybst.png)
 ![Mongo](https://www.vectorlogo.zone/logos/mongodb/mongodb-ar21.svg)
 <img src="https://iconape.com/wp-content/files/yd/371438/svg/371438.svg" alt="Selenium" width="50" height="50">
 ![javascript](https://www.vectorlogo.zone/logos/javascript/javascript-icon.svg)
