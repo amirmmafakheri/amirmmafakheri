@@ -9,7 +9,7 @@
 ![elastic](https://www.vectorlogo.zone/logos/elastic/elastic-ar21.svg)
 ![grafana](https://www.vectorlogo.zone/logos/grafana/grafana-ar21.svg)
 ![prometheusio](https://www.vectorlogo.zone/logos/prometheusio/prometheusio-ar21.svg)
-![Playwright](https://upload.wikimedia.org/wikipedia/commons/7/75/Playwright_Logo.svg)
+![Playwright](https://www.testmo.com/wp-content/uploads/2025/12/Testmo-Playwright-Blog-Header-V1.png)
 ![Mongo](https://www.vectorlogo.zone/logos/mongodb/mongodb-ar21.svg)
 <img src="https://iconape.com/wp-content/files/yd/371438/svg/371438.svg" alt="Selenium" width="50" height="50">
 ![javascript](https://www.vectorlogo.zone/logos/javascript/javascript-icon.svg)
