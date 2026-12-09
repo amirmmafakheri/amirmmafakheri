@@ -23,12 +23,12 @@
 ![Hackerone](https://www.vectorlogo.zone/logos/hackerone/hackerone-icon.svg)
 ![Hackerone](https://raw.githubusercontent.com/pheralb/svgl/main/static/library/sql-server.svg)
 <img src="https://www.vectorlogo.zone/logos/archlinux/archlinux-ar21.svg" alt="Selenium" width="200" height="100">
-![Owasp](https://www.vectorlogo.zone/logos/torproject/torproject-icon.svg)
+![Tor](https://www.vectorlogo.zone/logos/torproject/torproject-icon.svg)
 <img src="https://raw.githubusercontent.com/actions/starter-workflows/main/icons/aws.svg" alt="aws" width="50" height="50">
 <img src="https://vmc.digicert.com/e356d324-23fc-40da-ac12-384d26874513.svg" alt="flipper zero" width="50" height="50">
 ![Hackerone](https://raw.githubusercontent.com/keeferrourke/la-capitaine-icon-theme/master/apps/scalable/wireshark-alt.svg)
 <img src="https://upload.vectorlogo.zone/logos/kali/images/324c35f9-62e7-40d5-8d50-3d64fa06ad0e.svg" alt="Kali linux" width="100" height="100">
-![Owasp](https://upload.wikimedia.org/wikipedia/commons/e/ef/OWASP_black_logo.svg)
+![Owasp](https://api-security.owasp.org/editions/2019/en/images/owasp-logo.png)
 
 ## 
 [<img src="https://www.vectorlogo.zone/logos/twitter/twitter-tile.svg" width="32">](https://twitter.com/amirmmafakheri)
